@@ -28,7 +28,7 @@ export const Route = createFileRoute("/reviews")({
 
 const reviews = [
   { name: "Juanita Green", city: "Local Guide", text: "Shad was my electrian. He was very professional, courteous and kind.I will call him all times for any electrical work. He cared about the safety of me and my grandchildren. May God continue to bless him and his company.", rating: 5 },
-  { name: "keith Traywick", city: "Customer", text: "This Company was hired to wire my house ..Did not complete the job . The work that they did was good but failed to complete. Not to mention their employees left the front and back door open over night while new appliances and other materials was in the house. Had to repaint the living room due to moisture spots along the living room walls.", rating: 1 },
+  { name: "keith Traywick", city: "Customer", text: "This Company was hired to wire my house ..Did not complete the job . The work that they did was good but failed to complete. Not to mention their employees left the front and back door open over night while new appliances and other materials was in the house. Had to repaint the living room due to moisture spots along the living room walls.", rating: 1, ownerResponse: "Thank you for this feedback. We take jobsite security, property protection, and complete project follow-through seriously. We have reinforced our end-of-day lockup and walkthrough checklist with our crew, and we welcome the opportunity to discuss any unresolved concerns directly at (205) 634-8185." },
   { name: "Gena Kilgore", city: "Customer", text: "Shad was very responsive to my call. He did what he said he would and did a great job! Would definitely use him again and will recommend him to others!", rating: 5 },
   { name: "terrell mckinney", city: "Local Guide", text: "Does great work and do it at a fast paste. Would highly recommend them. They’re a life saver", rating: 5 },
   { name: "senea tubbs", city: "Local Guide", text: "best prices,on time,reliable", rating: 5 },
@@ -74,6 +74,12 @@ function ReviewsPage() {
                 <Quote className="absolute top-5 right-5 h-8 w-8 text-primary/20" />
                 <div className="flex gap-1">{[...Array(r.rating)].map((_, i) => <Star key={i} className="h-4 w-4 fill-primary text-primary" />)}</div>
                 <p className="mt-4 text-secondary leading-relaxed">"{r.text}"</p>
+                {(r as any).ownerResponse && (
+                  <div className="mt-4 p-4 rounded-xl bg-muted/60 border border-border text-xs text-muted-foreground leading-relaxed">
+                    <span className="font-semibold text-secondary block mb-1">Response from Shad Burnett (Owner):</span>
+                    {(r as any).ownerResponse}
+                  </div>
+                )}
                 <div className="mt-5 flex items-center gap-3">
                   <div className="h-10 w-10 rounded-full gradient-primary flex items-center justify-center text-secondary font-bold">{r.name[0]}</div>
                   <div>
