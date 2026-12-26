@@ -24,6 +24,7 @@ import { Route as ElectricianVanceAlRouteImport } from './routes/electrician-van
 import { Route as EmergencyElectricianTuscaloosaAlRouteImport } from './routes/emergency-electrician-tuscaloosa-al'
 import { Route as EvChargerInstallationTuscaloosaAlRouteImport } from './routes/ev-charger-installation-tuscaloosa-al'
 import { Route as GeneratorInstallationTuscaloosaAlRouteImport } from './routes/generator-installation-tuscaloosa-al'
+import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as LightingInstallationTuscaloosaAlRouteImport } from './routes/lighting-installation-tuscaloosa-al'
 import { Route as OutdoorWiringTuscaloosaAlRouteImport } from './routes/outdoor-wiring-tuscaloosa-al'
 import { Route as PanelUpgradesTuscaloosaAlRouteImport } from './routes/panel-upgrades-tuscaloosa-al'
@@ -35,6 +36,10 @@ import { Route as SitemapRouteImport } from './routes/sitemap'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SmartHomeInstallationTuscaloosaAlRouteImport } from './routes/smart-home-installation-tuscaloosa-al'
 import { Route as WiringUpgradesTuscaloosaAlRouteImport } from './routes/wiring-upgrades-tuscaloosa-al'
+import { Route as Guides200AmpPanelUpgradeCostAlabamaRouteImport } from './routes/guides.200-amp-panel-upgrade-cost-alabama'
+import { Route as GuidesEvChargerInstallationHomeRequirementsRouteImport } from './routes/guides.ev-charger-installation-home-requirements'
+import { Route as GuidesSignsHomeNeedsElectricalPanelUpgradeRouteImport } from './routes/guides.signs-home-needs-electrical-panel-upgrade'
+import { Route as GuidesWhyCircuitBreakerKeepsTrippingRouteImport } from './routes/guides.why-circuit-breaker-keeps-tripping'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -115,6 +120,11 @@ const GeneratorInstallationTuscaloosaAlRoute =
     path: '/generator-installation-tuscaloosa-al',
     getParentRoute: () => rootRouteImport,
   } as any)
+const GuidesRoute = GuidesRouteImport.update({
+  id: '/guides',
+  path: '/guides',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LightingInstallationTuscaloosaAlRoute =
   LightingInstallationTuscaloosaAlRouteImport.update({
     id: '/lighting-installation-tuscaloosa-al',
@@ -175,6 +185,30 @@ const WiringUpgradesTuscaloosaAlRoute =
     path: '/wiring-upgrades-tuscaloosa-al',
     getParentRoute: () => rootRouteImport,
   } as any)
+const Guides200AmpPanelUpgradeCostAlabamaRoute =
+  Guides200AmpPanelUpgradeCostAlabamaRouteImport.update({
+    id: '/200-amp-panel-upgrade-cost-alabama',
+    path: '/200-amp-panel-upgrade-cost-alabama',
+    getParentRoute: () => GuidesRoute,
+  } as any)
+const GuidesEvChargerInstallationHomeRequirementsRoute =
+  GuidesEvChargerInstallationHomeRequirementsRouteImport.update({
+    id: '/ev-charger-installation-home-requirements',
+    path: '/ev-charger-installation-home-requirements',
+    getParentRoute: () => GuidesRoute,
+  } as any)
+const GuidesSignsHomeNeedsElectricalPanelUpgradeRoute =
+  GuidesSignsHomeNeedsElectricalPanelUpgradeRouteImport.update({
+    id: '/signs-home-needs-electrical-panel-upgrade',
+    path: '/signs-home-needs-electrical-panel-upgrade',
+    getParentRoute: () => GuidesRoute,
+  } as any)
+const GuidesWhyCircuitBreakerKeepsTrippingRoute =
+  GuidesWhyCircuitBreakerKeepsTrippingRouteImport.update({
+    id: '/why-circuit-breaker-keeps-tripping',
+    path: '/why-circuit-breaker-keeps-tripping',
+    getParentRoute: () => GuidesRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -192,6 +226,7 @@ export interface FileRoutesByFullPath {
   '/emergency-electrician-tuscaloosa-al': typeof EmergencyElectricianTuscaloosaAlRoute
   '/ev-charger-installation-tuscaloosa-al': typeof EvChargerInstallationTuscaloosaAlRoute
   '/generator-installation-tuscaloosa-al': typeof GeneratorInstallationTuscaloosaAlRoute
+  '/guides': typeof GuidesRouteWithChildren
   '/lighting-installation-tuscaloosa-al': typeof LightingInstallationTuscaloosaAlRoute
   '/outdoor-wiring-tuscaloosa-al': typeof OutdoorWiringTuscaloosaAlRoute
   '/panel-upgrades-tuscaloosa-al': typeof PanelUpgradesTuscaloosaAlRoute
@@ -203,6 +238,10 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/smart-home-installation-tuscaloosa-al': typeof SmartHomeInstallationTuscaloosaAlRoute
   '/wiring-upgrades-tuscaloosa-al': typeof WiringUpgradesTuscaloosaAlRoute
+  '/guides/200-amp-panel-upgrade-cost-alabama': typeof Guides200AmpPanelUpgradeCostAlabamaRoute
+  '/guides/ev-charger-installation-home-requirements': typeof GuidesEvChargerInstallationHomeRequirementsRoute
+  '/guides/signs-home-needs-electrical-panel-upgrade': typeof GuidesSignsHomeNeedsElectricalPanelUpgradeRoute
+  '/guides/why-circuit-breaker-keeps-tripping': typeof GuidesWhyCircuitBreakerKeepsTrippingRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -220,6 +259,7 @@ export interface FileRoutesByTo {
   '/emergency-electrician-tuscaloosa-al': typeof EmergencyElectricianTuscaloosaAlRoute
   '/ev-charger-installation-tuscaloosa-al': typeof EvChargerInstallationTuscaloosaAlRoute
   '/generator-installation-tuscaloosa-al': typeof GeneratorInstallationTuscaloosaAlRoute
+  '/guides': typeof GuidesRouteWithChildren
   '/lighting-installation-tuscaloosa-al': typeof LightingInstallationTuscaloosaAlRoute
   '/outdoor-wiring-tuscaloosa-al': typeof OutdoorWiringTuscaloosaAlRoute
   '/panel-upgrades-tuscaloosa-al': typeof PanelUpgradesTuscaloosaAlRoute
@@ -231,6 +271,10 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/smart-home-installation-tuscaloosa-al': typeof SmartHomeInstallationTuscaloosaAlRoute
   '/wiring-upgrades-tuscaloosa-al': typeof WiringUpgradesTuscaloosaAlRoute
+  '/guides/200-amp-panel-upgrade-cost-alabama': typeof Guides200AmpPanelUpgradeCostAlabamaRoute
+  '/guides/ev-charger-installation-home-requirements': typeof GuidesEvChargerInstallationHomeRequirementsRoute
+  '/guides/signs-home-needs-electrical-panel-upgrade': typeof GuidesSignsHomeNeedsElectricalPanelUpgradeRoute
+  '/guides/why-circuit-breaker-keeps-tripping': typeof GuidesWhyCircuitBreakerKeepsTrippingRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -249,6 +293,7 @@ export interface FileRoutesById {
   '/emergency-electrician-tuscaloosa-al': typeof EmergencyElectricianTuscaloosaAlRoute
   '/ev-charger-installation-tuscaloosa-al': typeof EvChargerInstallationTuscaloosaAlRoute
   '/generator-installation-tuscaloosa-al': typeof GeneratorInstallationTuscaloosaAlRoute
+  '/guides': typeof GuidesRouteWithChildren
   '/lighting-installation-tuscaloosa-al': typeof LightingInstallationTuscaloosaAlRoute
   '/outdoor-wiring-tuscaloosa-al': typeof OutdoorWiringTuscaloosaAlRoute
   '/panel-upgrades-tuscaloosa-al': typeof PanelUpgradesTuscaloosaAlRoute
@@ -260,6 +305,10 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/smart-home-installation-tuscaloosa-al': typeof SmartHomeInstallationTuscaloosaAlRoute
   '/wiring-upgrades-tuscaloosa-al': typeof WiringUpgradesTuscaloosaAlRoute
+  '/guides/200-amp-panel-upgrade-cost-alabama': typeof Guides200AmpPanelUpgradeCostAlabamaRoute
+  '/guides/ev-charger-installation-home-requirements': typeof GuidesEvChargerInstallationHomeRequirementsRoute
+  '/guides/signs-home-needs-electrical-panel-upgrade': typeof GuidesSignsHomeNeedsElectricalPanelUpgradeRoute
+  '/guides/why-circuit-breaker-keeps-tripping': typeof GuidesWhyCircuitBreakerKeepsTrippingRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -279,6 +328,7 @@ export interface FileRouteTypes {
     | '/emergency-electrician-tuscaloosa-al'
     | '/ev-charger-installation-tuscaloosa-al'
     | '/generator-installation-tuscaloosa-al'
+    | '/guides'
     | '/lighting-installation-tuscaloosa-al'
     | '/outdoor-wiring-tuscaloosa-al'
     | '/panel-upgrades-tuscaloosa-al'
@@ -290,6 +340,10 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/smart-home-installation-tuscaloosa-al'
     | '/wiring-upgrades-tuscaloosa-al'
+    | '/guides/200-amp-panel-upgrade-cost-alabama'
+    | '/guides/ev-charger-installation-home-requirements'
+    | '/guides/signs-home-needs-electrical-panel-upgrade'
+    | '/guides/why-circuit-breaker-keeps-tripping'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -307,6 +361,7 @@ export interface FileRouteTypes {
     | '/emergency-electrician-tuscaloosa-al'
     | '/ev-charger-installation-tuscaloosa-al'
     | '/generator-installation-tuscaloosa-al'
+    | '/guides'
     | '/lighting-installation-tuscaloosa-al'
     | '/outdoor-wiring-tuscaloosa-al'
     | '/panel-upgrades-tuscaloosa-al'
@@ -318,6 +373,10 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/smart-home-installation-tuscaloosa-al'
     | '/wiring-upgrades-tuscaloosa-al'
+    | '/guides/200-amp-panel-upgrade-cost-alabama'
+    | '/guides/ev-charger-installation-home-requirements'
+    | '/guides/signs-home-needs-electrical-panel-upgrade'
+    | '/guides/why-circuit-breaker-keeps-tripping'
   id:
     | '__root__'
     | '/'
@@ -335,6 +394,7 @@ export interface FileRouteTypes {
     | '/emergency-electrician-tuscaloosa-al'
     | '/ev-charger-installation-tuscaloosa-al'
     | '/generator-installation-tuscaloosa-al'
+    | '/guides'
     | '/lighting-installation-tuscaloosa-al'
     | '/outdoor-wiring-tuscaloosa-al'
     | '/panel-upgrades-tuscaloosa-al'
@@ -346,6 +406,10 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/smart-home-installation-tuscaloosa-al'
     | '/wiring-upgrades-tuscaloosa-al'
+    | '/guides/200-amp-panel-upgrade-cost-alabama'
+    | '/guides/ev-charger-installation-home-requirements'
+    | '/guides/signs-home-needs-electrical-panel-upgrade'
+    | '/guides/why-circuit-breaker-keeps-tripping'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -364,6 +428,7 @@ export interface RootRouteChildren {
   EmergencyElectricianTuscaloosaAlRoute: typeof EmergencyElectricianTuscaloosaAlRoute
   EvChargerInstallationTuscaloosaAlRoute: typeof EvChargerInstallationTuscaloosaAlRoute
   GeneratorInstallationTuscaloosaAlRoute: typeof GeneratorInstallationTuscaloosaAlRoute
+  GuidesRoute: typeof GuidesRouteWithChildren
   LightingInstallationTuscaloosaAlRoute: typeof LightingInstallationTuscaloosaAlRoute
   OutdoorWiringTuscaloosaAlRoute: typeof OutdoorWiringTuscaloosaAlRoute
   PanelUpgradesTuscaloosaAlRoute: typeof PanelUpgradesTuscaloosaAlRoute
@@ -484,6 +549,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GeneratorInstallationTuscaloosaAlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/guides': {
+      id: '/guides'
+      path: '/guides'
+      fullPath: '/guides'
+      preLoaderRoute: typeof GuidesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/lighting-installation-tuscaloosa-al': {
       id: '/lighting-installation-tuscaloosa-al'
       path: '/lighting-installation-tuscaloosa-al'
@@ -561,8 +633,57 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WiringUpgradesTuscaloosaAlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/guides/200-amp-panel-upgrade-cost-alabama': {
+      id: '/guides/200-amp-panel-upgrade-cost-alabama'
+      path: '/200-amp-panel-upgrade-cost-alabama'
+      fullPath: '/guides/200-amp-panel-upgrade-cost-alabama'
+      preLoaderRoute: typeof Guides200AmpPanelUpgradeCostAlabamaRouteImport
+      parentRoute: typeof GuidesRoute
+    }
+    '/guides/ev-charger-installation-home-requirements': {
+      id: '/guides/ev-charger-installation-home-requirements'
+      path: '/ev-charger-installation-home-requirements'
+      fullPath: '/guides/ev-charger-installation-home-requirements'
+      preLoaderRoute: typeof GuidesEvChargerInstallationHomeRequirementsRouteImport
+      parentRoute: typeof GuidesRoute
+    }
+    '/guides/signs-home-needs-electrical-panel-upgrade': {
+      id: '/guides/signs-home-needs-electrical-panel-upgrade'
+      path: '/signs-home-needs-electrical-panel-upgrade'
+      fullPath: '/guides/signs-home-needs-electrical-panel-upgrade'
+      preLoaderRoute: typeof GuidesSignsHomeNeedsElectricalPanelUpgradeRouteImport
+      parentRoute: typeof GuidesRoute
+    }
+    '/guides/why-circuit-breaker-keeps-tripping': {
+      id: '/guides/why-circuit-breaker-keeps-tripping'
+      path: '/why-circuit-breaker-keeps-tripping'
+      fullPath: '/guides/why-circuit-breaker-keeps-tripping'
+      preLoaderRoute: typeof GuidesWhyCircuitBreakerKeepsTrippingRouteImport
+      parentRoute: typeof GuidesRoute
+    }
   }
 }
+
+interface GuidesRouteChildren {
+  Guides200AmpPanelUpgradeCostAlabamaRoute: typeof Guides200AmpPanelUpgradeCostAlabamaRoute
+  GuidesEvChargerInstallationHomeRequirementsRoute: typeof GuidesEvChargerInstallationHomeRequirementsRoute
+  GuidesSignsHomeNeedsElectricalPanelUpgradeRoute: typeof GuidesSignsHomeNeedsElectricalPanelUpgradeRoute
+  GuidesWhyCircuitBreakerKeepsTrippingRoute: typeof GuidesWhyCircuitBreakerKeepsTrippingRoute
+}
+
+const GuidesRouteChildren: GuidesRouteChildren = {
+  Guides200AmpPanelUpgradeCostAlabamaRoute:
+    Guides200AmpPanelUpgradeCostAlabamaRoute,
+  GuidesEvChargerInstallationHomeRequirementsRoute:
+    GuidesEvChargerInstallationHomeRequirementsRoute,
+  GuidesSignsHomeNeedsElectricalPanelUpgradeRoute:
+    GuidesSignsHomeNeedsElectricalPanelUpgradeRoute,
+  GuidesWhyCircuitBreakerKeepsTrippingRoute:
+    GuidesWhyCircuitBreakerKeepsTrippingRoute,
+}
+
+const GuidesRouteWithChildren =
+  GuidesRoute._addFileChildren(GuidesRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
@@ -582,6 +703,7 @@ const rootRouteChildren: RootRouteChildren = {
     EvChargerInstallationTuscaloosaAlRoute,
   GeneratorInstallationTuscaloosaAlRoute:
     GeneratorInstallationTuscaloosaAlRoute,
+  GuidesRoute: GuidesRouteWithChildren,
   LightingInstallationTuscaloosaAlRoute: LightingInstallationTuscaloosaAlRoute,
   OutdoorWiringTuscaloosaAlRoute: OutdoorWiringTuscaloosaAlRoute,
   PanelUpgradesTuscaloosaAlRoute: PanelUpgradesTuscaloosaAlRoute,

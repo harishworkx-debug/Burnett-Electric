@@ -83,6 +83,7 @@ export function Footer() {
             <Link to="/" className="hover:text-primary">Home</Link>
             <Link to="/about" className="hover:text-primary">About Us</Link>
             <Link to="/services" className="hover:text-primary">Services</Link>
+            <Link to="/guides" className="hover:text-primary">Guides</Link>
             <Link to="/reviews" className="hover:text-primary">Reviews</Link>
             <Link to="/contact" className="hover:text-primary">Contact</Link>
             <Link to="/sitemap" className="hover:text-primary">HTML Sitemap</Link>
