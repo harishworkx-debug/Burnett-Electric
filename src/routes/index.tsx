@@ -161,7 +161,7 @@ function HomePage() {
               </div>
 
               <div className="mt-10 flex flex-wrap gap-3">
-                {["Licensed & Insured", "Residential Specialist", "Upfront Itemized Pricing", "Locally Owned & Operated"].map((b) => (
+                {["Residential Electrician in Tuscaloosa, AL", "Electrical Repairs & Panel Upgrades", "Emergency Electrical Service", "Serving Northport, Buhl & West AL"].map((b) => (
                   <span key={b} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full glass-dark border border-white/10 text-white/90 text-xs font-medium">
                     <ShieldCheck className="h-3.5 w-3.5 text-primary" /> {b}
                   </span>
