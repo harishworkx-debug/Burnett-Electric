@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Electrician in Tuscaloosa, AL | Burnett Electric" },
-      { name: "description", content: "Burnett Electric provides residential electrical repairs, wiring, panel upgrades, lighting, generators and EV charger installation in Tuscaloosa, AL. Call (205) 634-8185." },
+      { name: "description", content: "Need a residential electrician in Tuscaloosa, AL? Contact Burnett Electric for electrical repairs, panel upgrades, home rewiring, generators and more. Request an estimate." },
       { name: "robots", content: "index, follow" },
       { property: "og:title", content: "Electrician in Tuscaloosa, AL | Burnett Electric" },
       { property: "og:description", content: "Licensed & insured residential electrical services for homeowners across Tuscaloosa, Northport, and West Alabama." },
@@ -146,10 +146,10 @@ function HomePage() {
                 <Zap className="h-3.5 w-3.5" fill="currentColor" /> Serving Tuscaloosa • Northport • Buhl & Surrounding West AL
               </div>
               <h1 className="font-display text-5xl sm:text-6xl md:text-7xl font-bold leading-[1.02] max-w-4xl">
-                Electrician in Tuscaloosa, AL
+                Trusted Residential Electrician in Tuscaloosa, AL
               </h1>
               <p className="mt-6 text-lg md:text-xl text-white/80 max-w-2xl">
-                Licensed & Insured Residential Electrical Services for Homeowners Across Tuscaloosa and West Alabama
+                Burnett Electric provides residential electrical services in Tuscaloosa, Northport, Buhl, and surrounding West Alabama communities—putting safety, quality workmanship, and clear communication first.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4">
                 <a href={BUSINESS.phoneHref} className="pulse-ring group inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full gradient-primary text-secondary font-semibold shadow-glow hover:scale-105 transition-transform">
