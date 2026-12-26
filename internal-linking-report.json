@@ -30,6 +30,16 @@
     "isValidDestination": true
   },
   {
+    "source": "/generator-installation-tuscaloosa-al",
+    "destination": "/panel-upgrades-tuscaloosa-al",
+    "isValidDestination": true
+  },
+  {
+    "source": "/ev-charger-installation-tuscaloosa-al",
+    "destination": "/panel-upgrades-tuscaloosa-al",
+    "isValidDestination": true
+  },
+  {
     "source": "/electrician-northport",
     "destination": "/wiring-upgrades-tuscaloosa-al",
     "isValidDestination": true
