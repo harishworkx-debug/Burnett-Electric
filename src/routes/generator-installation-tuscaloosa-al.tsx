@@ -57,6 +57,22 @@ export const Route = createFileRoute("/generator-installation-tuscaloosa-al")({
         { to: "/electrical-repairs-tuscaloosa-al", label: "Electrical Repairs" },
         { to: "/wiring-upgrades-tuscaloosa-al", label: "Wiring Upgrades" },
       ]}
-    />
+          problemImage={IMG.outdoor}
+      problemImageAlt="Standby generator and outdoor electrical installation in Tuscaloosa, AL"
+    >
+      <h2>Standby Generators, Transfer Switches & Installation Factors</h2>
+      <p>
+        Severe thunderstorms, straight-line winds, and winter ice events across Tuscaloosa County and rural West Alabama frequently knock out overhead utility lines. A properly sized backup power system protects your home's HVAC, refrigeration, medical devices, and well pumps without relying on extension cords.
+      </p>
+      <h3>Automatic Transfer Switches (ATS) vs. Manual Interlock Kits</h3>
+      <ul>
+        <li><strong>Whole-Home Automatic Standby Systems:</strong> Permanently installed outside your home and connected to natural gas or propane. When utility power drops, the Automatic Transfer Switch (ATS) isolates your home from the grid and restores power within seconds.</li>
+        <li><strong>Manual Transfer Switches & Panel Interlocks:</strong> A cost-effective option for homeowners using a portable generator. We install a dedicated exterior power inlet box and a code-compliant mechanical interlock on your main breaker panel so you can safely power essential circuits without back-feeding utility lines.</li>
+      </ul>
+      <h3>What Affects Generator Installation Cost?</h3>
+      <p>
+        Total project cost depends on generator kW capacity (based on an NEC load calculation of your HVAC, water heater, and appliances), distance from the gas meter and main electrical panel, and whether a <a href="/panel-upgrades-tuscaloosa-al">service panel upgrade</a> is needed to accommodate the transfer switch. We provide a firm, itemized quote after an on-site assessment.
+      </p>
+    </ServicePageLayout>
   ),
 });

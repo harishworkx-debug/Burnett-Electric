@@ -24,6 +24,8 @@ export function ServicePageLayout({
   process,
   faqs,
   related,
+  problemImage,
+  problemImageAlt,
   children,
 }: {
   slug: string;
@@ -38,6 +40,8 @@ export function ServicePageLayout({
   process: { title: string; desc: string }[];
   faqs: { q: string; a: string }[];
   related: { to: string; label: string }[];
+  problemImage?: string;
+  problemImageAlt?: string;
   children?: React.ReactNode;
 }) {
   const url = `${BUSINESS.domain}/${slug}`;
@@ -126,7 +130,7 @@ export function ServicePageLayout({
 
       <section className="py-20 bg-surface">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
-          <motion.img initial={false} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} src={IMG.repair} alt="Electrician diagnosing issue" loading="lazy" className="w-full h-[420px] object-cover rounded-3xl shadow-elegant" />
+          <motion.img initial={false} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} src={problemImage || IMG.repair} alt={problemImageAlt || `${h1} inspection`} loading="lazy" className="w-full h-[420px] object-cover rounded-3xl shadow-elegant" />
           <div>
             <SectionHeading center={false} eyebrow="Common problems" title="Signs you need this service" />
             <ul className="mt-8 space-y-4">

@@ -57,6 +57,19 @@ export const Route = createFileRoute("/emergency-electrician-tuscaloosa-al")({
         { to: "/electrical-repairs-tuscaloosa-al", label: "Electrical Repairs" },
         { to: "/generator-installation-tuscaloosa-al", label: "Generator Installation" },
       ]}
-    />
+          problemImage={IMG.panel}
+      problemImageAlt="Emergency electrical panel and breaker troubleshooting in Tuscaloosa, AL"
+    >
+      <h2>Emergency Electrical Availability & Same-Day Dispatch</h2>
+      <p>
+        When an electrical hazard threatens your home's safety, waiting days for a standard appointment isn't an option. Based in Buhl just minutes from Tuscaloosa and Northport, Burnett Electric prioritizes same-day emergency dispatch for urgent residential electrical failures.
+      </p>
+      <h3>When to Call for Emergency Electrical Service</h3>
+      <ul>
+        <li><strong>Sparking, Buzzing, or Hot Breaker Panels:</strong> Clear signs of loose busbar connections or failing breakers that pose an immediate fire risk.</li>
+        <li><strong>Burning Plastic or Fishy Odors:</strong> Indicates overheating wire insulation behind outlets, switches, or inside the main panel.</li>
+        <li><strong>Partial Power Loss or Storm Mast Damage:</strong> If half your home has lost power or a fallen limb has pulled your weatherhead/service mast away from the house, call us immediately at <a href="tel:+12056348185">(205) 634-8185</a>.</li>
+      </ul>
+    </ServicePageLayout>
   ),
 });

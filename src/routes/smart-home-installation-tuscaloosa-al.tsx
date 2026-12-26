@@ -57,6 +57,19 @@ export const Route = createFileRoute("/smart-home-installation-tuscaloosa-al")({
         { to: "/lighting-installation-tuscaloosa-al", label: "Lighting Installation" },
         { to: "/wiring-upgrades-tuscaloosa-al", label: "Wiring Upgrades" },
       ]}
-    />
+          problemImage={IMG.home}
+      problemImageAlt="Smart home switches and automated lighting installation in Tuscaloosa, AL"
+    >
+      <h2>Smart Switches, Lighting Controls & Connected Home Wiring</h2>
+      <p>
+        Many older Tuscaloosa homes lack neutral wires inside wall switch boxes, which are required for most Wi-Fi, Z-Wave, and Zigbee smart switches. We safely wire and configure smart home controls without overloading existing switch boxes.
+      </p>
+      <h3>Smart Home Electrical Installations</h3>
+      <ul>
+        <li><strong>Smart Dimmers & Multi-Way Switches:</strong> Clean installation of Lutron Caséta, Leviton, and Kasa smart switches, including 3-way and 4-way hallway configurations.</li>
+        <li><strong>Smart Thermostats & C-Wire Power:</strong> Dedicated common wire (C-wire) solutions for Nest, Ecobee, and Honeywell smart thermostats.</li>
+        <li><strong>Hardwired Video Doorbells & Security Cameras:</strong> Upgrading underpowered doorbell transformers (to 16V–24V) and installing exterior soffit outlets for floodlight cameras.</li>
+      </ul>
+    </ServicePageLayout>
   ),
 });

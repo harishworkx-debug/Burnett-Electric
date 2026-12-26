@@ -57,6 +57,20 @@ export const Route = createFileRoute("/lighting-installation-tuscaloosa-al")({
         { to: "/outdoor-wiring-tuscaloosa-al", label: "Outdoor Wiring" },
         { to: "/electrical-repairs-tuscaloosa-al", label: "Electrical Repairs" },
       ]}
-    />
+          problemImage={IMG.bulb}
+      problemImageAlt="Recessed LED lighting and ceiling fan installation in Tuscaloosa, AL"
+    >
+      <h2>Recessed Lighting, Ceiling Fans & LED Upgrades</h2>
+      <p>
+        Properly installed lighting and ceiling fans improve home comfort, lower summer cooling bills, and modernize older rooms. We handle both fixture replacements and new circuit layouts where no existing ceiling box is present.
+      </p>
+      <h3>What We Install</h3>
+      <ul>
+        <li><strong>Recessed LED Can & Wafer Lighting:</strong> Clean, low-profile IC-rated LED fixtures for kitchens, living rooms, and hallways—paired with compatible LED dimmer switches to prevent flickering or buzzing.</li>
+        <li><strong>Ceiling Fan Bracing & Installation:</strong> Heavy-duty fan-rated ceiling boxes securely anchored to joists so heavy fans run quietly without wobbling.</li>
+        <li><strong>Chandeliers, Pendants & Vanity Fixtures:</strong> Safe mounting and balanced wiring for dining rooms, foyers, and bathroom remodels.</li>
+        <li><strong>Hardwired Smoke & Carbon Monoxide Detectors:</strong> Interconnected 120V detectors with battery backup to meet current residential safety codes.</li>
+      </ul>
+    </ServicePageLayout>
   ),
 });

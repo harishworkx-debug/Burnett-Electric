@@ -57,6 +57,20 @@ export const Route = createFileRoute("/outdoor-wiring-tuscaloosa-al")({
         { to: "/wiring-upgrades-tuscaloosa-al", label: "Wiring Upgrades" },
         { to: "/electrical-repairs-tuscaloosa-al", label: "Electrical Repairs" },
       ]}
-    />
+          problemImage={IMG.outdoor}
+      problemImageAlt="Outdoor landscape lighting and weatherproof electrical wiring in Tuscaloosa, AL"
+    >
+      <h2>Outdoor Electrical Services for Tuscaloosa Homes & Outbuildings</h2>
+      <p>
+        Exterior electrical installations in Alabama must withstand high humidity, heavy rain, and summer heat. Every outdoor circuit we install uses weather-resistant (WR) components, in-use bubble covers, and GFCI protection to prevent moisture-related tripping and shock hazards.
+      </p>
+      <h3>Our Outdoor Wiring Capabilities</h3>
+      <ul>
+        <li><strong>Landscape & Security Lighting:</strong> Low-voltage path lighting, architectural uplighting, and motion-activated LED security floodlights.</li>
+        <li><strong>Weatherproof Outdoor Outlets & Patios:</strong> Dedicated 20A GFCI-protected receptacles for outdoor kitchens, decks, and holiday lighting.</li>
+        <li><strong>Pool, Spa & Hot Tub Wiring:</strong> Code-compliant GFCI disconnects, equipotential bonding, and dedicated 240V circuits for hot tubs and pool pumps.</li>
+        <li><strong>Detached Garages, Barns & Workshops:</strong> Proper underground trenching, PVC/UF-B burial depth compliance, and dedicated subpanels for high-draw shop equipment.</li>
+      </ul>
+    </ServicePageLayout>
   ),
 });

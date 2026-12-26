@@ -57,6 +57,18 @@ export const Route = createFileRoute("/ev-charger-installation-tuscaloosa-al")({
         { to: "/wiring-upgrades-tuscaloosa-al", label: "Wiring Upgrades" },
         { to: "/panel-upgrades-tuscaloosa-al", label: "Panel Upgrades" },
       ]}
-    />
+          problemImage={IMG.wiring}
+      problemImageAlt="Level 2 EV charger 240V dedicated circuit installation in Tuscaloosa, AL"
+    >
+      <h2>Level 2 EV Charger Installation & Electrical Load Assessment</h2>
+      <p>
+        Plug-in Level 1 (120V) charging can take days to replenish an electric vehicle battery. A dedicated Level 2 (240V) home charging station delivers 25 to 45 miles of range per hour, letting you wake up to a full charge every morning.
+      </p>
+      <h3>Load Calculations & Charger Compatibility</h3>
+      <ul>
+        <li><strong>NEC Electrical Load Assessment:</strong> Before adding a 40A to 60A continuous-duty EV circuit, we calculate your home's existing electrical demand to verify your main panel can safely support it—or recommend a <a href="/panel-upgrades-tuscaloosa-al">200A panel upgrade</a> or load-management device if needed.</li>
+        <li><strong>Hardwired Wall Connectors & NEMA 14-50 Outlets:</strong> We install Tesla Wall Connectors, ChargePoint, Rivian, Ford, and universal J1772 chargers, using heavy-gauge copper wire and industrial-grade 240V receptacles or hardwired whips.</li>
+      </ul>
+    </ServicePageLayout>
   ),
 });
